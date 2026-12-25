@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Swami Brahme | Portfolio</title>
+
+    <meta name="description" content="Portfolio of Swami Brahme, B.Tech Electronics and Telecommunication Engineering student.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07111f;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0e1c2e;
+            padding: 18px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #263b55;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #63b3ff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #63b3ff;
+        }
+
+        .hero {
+            min-height: 90vh;
+            padding: 70px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-text {
+            max-width: 650px;
+        }
+
+        .hero-text h3 {
+            color: #a8b7ca;
+        }
+
+        .hero-text h1 {
+            font-size: 55px;
+            margin: 15px 0;
+        }
+
+        .hero-text h1 span {
+            color: #63b3ff;
+        }
+
+        .hero-text p {
+            color: #a8b7ca;
+            margin: 20px 0 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #63b3ff;
+            color: #07111f;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .profile-img {
+            width: 320px;
+            height: 390px;
+            object-fit: cover;
+            object-position: center 25%;
+            border-radius: 20px;
+            border: 3px solid #63b3ff;
+            box-shadow: 0 0 25px rgba(99,179,255,0.2);
+        }
+
+        section {
+            padding: 70px 8%;
+            scroll-margin-top: 75px;
+        }
+
+        h2 {
+            color: #63b3ff;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #101d30;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #263b55;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #63b3ff;
+        }
+
+        .card h3 {
+            color: #63b3ff;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #a8b7ca;
+            margin-bottom: 8px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #173451;
+            padding: 10px 18px;
+            border-radius: 8px;
+            border: 1px solid #294c6c;
+            transition: 0.3s;
+        }
+
+        .skills span:hover {
+            background: #63b3ff;
+            color: #07111f;
+        }
+
+        .card a {
+            color: #63b3ff;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0e1c2e;
+            color: #a8b7ca;
+        }
+
+        @media (max-width: 768px) {
+
+            header {
+                padding: 15px 5%;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                justify-content: center;
+                gap: 12px;
+                font-size: 13px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 50px 5%;
+            }
+
+            .hero-text h1 {
+                font-size: 38px;
+            }
+
+            .profile-img {
+                width: 250px;
+                height: 300px;
+            }
+
+            section {
+                padding: 50px 5%;
+            }
+
+            h2 {
+                font-size: 27px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">SWAMI.</div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <div class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Swami <span>Brahme</span></h1>
+
+            <h3>B.Tech E&TC Student</h3>
+
+            <p>
+                I am an Electronics and Telecommunication
+                Engineering student interested in Embedded
+                Systems, VLSI, IoT and Electronics Design.
+
+                I am looking for an entry-level engineering
+                opportunity to develop my technical skills
+                and build a successful career.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+            <a href="https://www.linkedin.com/in/swami-brahme/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn">LinkedIn</a>
+
+        </div>
+
+        <!-- PROFILE PHOTO -->
+        <img
+            src="./image/profile-photo.png.jpeg"
+            alt="Swami Brahme Profile Photo"
+            class="profile-img"
+        >
+
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <div class="card">
+
+            <p>
+                I am pursuing B.Tech in Electronics and
+                Telecommunication Engineering at Sandip University.
+            </p>
+
+            <p>
+                I have knowledge of Analog Electronics,
+                Digital Electronics and C Programming.
+            </p>
+
+            <p>
+                I am passionate about learning new technologies
+                and building practical engineering projects.
+            </p>
+
+            <p>
+                My goal is to become a skilled Embedded
+                Systems Engineer.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="card">
+
+            <h3>B.Tech – Electronics & Telecommunication</h3>
+
+            <p>School of Engineering and Technology (SOET)</p>
+
+            <p>Sandip University</p>
+
+            <p>Expected Graduation: 2027</p>
+
+            <p>CGPA: 7.77</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Diploma – Mechanical Engineering</h3>
+
+            <p>Diploma Qualification</p>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+
+            <span>C Programming</span>
+            <span>Digital Electronics</span>
+            <span>Analog Electronics</span>
+            <span>Embedded Systems</span>
+            <span>VLSI</span>
+            <span>IoT</span>
+            <span>Electronics Design</span>
+            <span>Telecommunication</span>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="card">
+
+            <h3>Solar Drone</h3>
+
+            <p>
+                An academic project exploring the use of
+                solar energy in a drone system.
+            </p>
+
+            <p>
+                Project details, components, working principle
+                and personal contribution can be added here.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+
+        <h2>Experience</h2>
+
+        <div class="card">
+
+            <h3>Ideal Info Tech</h3>
+
+            <p><strong>Role:</strong> Data Analyst</p>
+
+            <p><strong>Duration:</strong> 6 Months</p>
+
+            <p>
+                Worked in a data analyst role and gained
+                professional experience.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="card">
+
+            <p><strong>Name:</strong> Swami Brahme</p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:swamibrahme59@gmail.com">
+                    swamibrahme59@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                <a href="tel:+918668280034">
+                    +91 86682 80034
+                </a>
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Nashik, Maharashtra
+            </p>
+
+            <p>
+                <strong>LinkedIn:</strong>
+                <a
+                    href="https://www.linkedin.com/in/swami-brahme/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    My LinkedIn Profile
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Swami Brahme | Personal Portfolio</p>
+
+        <p>Designed with HTML and CSS</p>
+
+    </footer>
+
+</body>
+</html>
